@@ -1,0 +1,24 @@
+{
+  "name": "@shipflow/jobs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@shipflow/ai": "workspace:*",
+    "@shipflow/billing": "workspace:*",
+    "@shipflow/db": "workspace:*",
+    "@shipflow/env": "workspace:*",
+    "@shipflow/github": "workspace:*",
+    "inngest": "4.18.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.14.0"
+  }
+}

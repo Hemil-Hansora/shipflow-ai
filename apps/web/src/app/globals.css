@@ -1,0 +1,3 @@
+@import '@shipflow/ui/globals.css';
+
+@source '../../../../packages/ui/src/**/*.tsx';

@@ -1,0 +1,22 @@
+{
+  "name": "@shipflow/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.36",
+    "@ai-sdk/openai": "4.0.38",
+    "@shipflow/env": "workspace:*",
+    "ai": "7.0.58",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.14.0"
+  }
+}
