@@ -45,7 +45,7 @@ jobs:
 
       - run: pnpm db:generate
 
-      - run: pnpm --filter @shipflow/db deploy
+      - run: pnpm db:deploy
 
       - run: pnpm format:check
 

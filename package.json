@@ -16,6 +16,7 @@
     "db:generate": "pnpm --filter @shipflow/db generate",
     "db:push": "pnpm --filter @shipflow/db push",
     "db:migrate": "pnpm --filter @shipflow/db migrate",
+    "db:deploy": "pnpm --filter @shipflow/db migrate:deploy",
     "db:seed": "pnpm --filter @shipflow/web seed",
     "db:studio": "pnpm --filter @shipflow/db studio",
     "inngest:dev": "npx inngest-cli@latest dev -u http://localhost:3000/api/inngest"
